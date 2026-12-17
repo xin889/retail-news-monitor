@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17T06:02:21.378060Z",
+    "generated_at": "2026-12-17T17:53:35.795168Z",
     "total": 1500,
-    "today_count": 18,
-    "last_7_days_count": 512,
+    "today_count": 0,
+    "last_7_days_count": 446,
     "ai_mode": "rule_based",
     "ai_provider": "rule_based",
     "ai_model": "",
@@ -12,7 +12,7 @@
   "summaries": {
     "platform": {
       "title": "诸葛参谋",
-      "updated_at": "2026-12-17T06:02:19.905093Z",
+      "updated_at": "2026-12-17T17:53:34.458084Z",
       "analysis_mode": "rule_based",
       "bullets": [
         {
@@ -35,7 +35,7 @@
     },
     "retailer": {
       "title": "诸葛参谋",
-      "updated_at": "2026-12-17T06:02:20.624737Z",
+      "updated_at": "2026-12-17T17:53:35.114075Z",
       "analysis_mode": "rule_based",
       "bullets": [
         {
@@ -58,7 +58,7 @@
     },
     "category": {
       "title": "诸葛参谋",
-      "updated_at": "2026-12-17T06:02:21.344808Z",
+      "updated_at": "2026-12-17T17:53:35.775811Z",
       "analysis_mode": "rule_based",
       "bullets": [
         {
@@ -83,7 +83,7 @@
   "briefings": {
     "platform": {
       "title": "今日快讯",
-      "updated_at": "2026-12-17T06:02:21.353345Z",
+      "updated_at": "2026-12-17T17:53:35.782023Z",
       "items": [
         {
           "entity": "美团",
@@ -142,14 +142,6 @@
           "importance": 5
         },
         {
-          "entity": "抖音电商",
-          "text": "TikTokShop美国重复铺货管控升级：判定标准处罚规则及合规避坑指南-全球定",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5tUjU3elF0cDR2WUM3SlpzSEdubmVlcGt0M0VhdnlHVkpGMTNGbjAwSjdPX2tfX2Q2ek5HdnJ2eC1zYW1YZ1Q3U1k5V2kyUQ?oc=5",
-          "source": "全球定制网",
-          "published": "2026-12-10T08:45:23Z",
-          "importance": 5
-        },
-        {
           "entity": "美团",
           "text": "支付宝新增免费短剧入口为闪购、本地生活导流-零售",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iTmwwS2dQdmJmUW9rLTJ6OFBidFZjamtLeVNtYVcwRVBDTVRwa2JkREl2Mnd1dzdnb2dFdEdjYU5OdFBBRGpjM1JTZ0JKM2tVS09TZ0h3?oc=5",
@@ -180,12 +172,20 @@
           "source": "创业邦",
           "published": "2026-12-16T06:02:16Z",
           "importance": 4
+        },
+        {
+          "entity": "美团",
+          "text": "【独家】美团医药健康会员卡付费用户超300万",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zNVNfVHFmVUlFcC03NG5wVTI4NWpjaDZYa3RXYjU5Z1BhSkJCY2d6LW0yTDhSU0ZfTWNrbWRmQ0pNTUdpam9JdzQ5RkNCYnRFX0lXSWJobno?oc=5",
+          "source": "Jiemian.com",
+          "published": "2026-12-16T02:17:27Z",
+          "importance": 4
         }
       ]
     },
     "retailer": {
       "title": "今日快讯",
-      "updated_at": "2026-12-17T06:02:21.363820Z",
+      "updated_at": "2026-12-17T17:53:35.787742Z",
       "items": [
         {
           "entity": "胖东来",
@@ -287,7 +287,7 @@
     },
     "category": {
       "title": "今日快讯",
-      "updated_at": "2026-12-17T06:02:21.378044Z",
+      "updated_at": "2026-12-17T17:53:35.795153Z",
       "items": [
         {
           "entity": "母婴",
